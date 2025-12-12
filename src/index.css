@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  /* background: black;
+  color: white; */
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+body, * {
+  cursor: none !important;
+}
+/* Gotham Thin */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/Gotham-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+}
+
+/* Gotham ExtraLight */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/Gotham-XLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+}
+
+/* Gotham Light */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/GothamLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* Gotham Book (Regular) */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/GothamBook.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Gotham Medium */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/GothamMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+/* Gotham Bold */
+@font-face {
+  font-family: "Gotham";
+  src: url("/fonts/gotham/GothamBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}

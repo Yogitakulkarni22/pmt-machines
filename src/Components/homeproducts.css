@@ -1,0 +1,180 @@
+/* MAIN SECTION */
+.products-section {
+  width: 95%;
+  max-width: 1200px;
+  margin: auto;
+  margin-top: 100px;
+}
+
+.products-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 28px;
+  margin-bottom: 25px;
+  text-align: left;
+  font-weight: 500;
+  color: #222;
+}
+
+/* GRID */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* PRODUCT CARD */
+.product-card {
+    background-color: #F7F7F7;
+  border-radius: 14px;
+   min-height: 380px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+/* TOP IMAGE AREA */
+.product-img {
+  background: #d26954;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img img {
+  max-width: 90%;
+  max-height: 320px;
+  margin-bottom: -80px;
+  object-fit: contain;
+  transition: all 0.3s ease;
+}
+.small-height-img {
+  height: 200px !important;   /* adjust size */
+  object-fit: contain;
+}
+
+/* CONTENT */
+.product-content {
+  padding: 50px 20px 25px;
+
+   flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-content h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  margin-bottom: 6px;
+  font-weight: 500;   /* medium */
+  color: #222;
+}
+
+.product-content p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;   /* light */
+  color: #1A1B1B;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+
+/* BUTTONS */
+.product-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  font-family: "Gotham", sans-serif;
+  padding: 6px 18px;
+  border-radius: 25px;
+  border: 1px solid #F87E65;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.25s;
+}
+
+.brochure-btn {
+  background: #D56852;
+  color: white;
+  /* background: #fff; */
+}
+
+
+
+.explore-btn1 {
+  background: white;
+  color: black;
+}
+
+.explore-btn1:hover {
+  background: #D56852;
+  color: #fff;
+}
+
+/* ============================================= */
+/* RESPONSIVENESS */
+/* ============================================= */
+
+/* MEDIUM SCREENS */
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-img {
+    height: 180px;
+  }
+
+  .product-img img {
+    margin-bottom: -60px;
+  }
+}
+
+/* SMALL SCREENS */
+@media (max-width: 600px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .product-card {
+    border-radius: 12px;
+     min-height: 350px;
+    
+  }
+
+  .product-img {
+    height: 150px;
+  }
+
+  .product-img img {
+    max-height: 180px;
+    margin-bottom: -40px;
+  }
+
+  .product-content {
+    padding: 46px 18px 22px;
+  }
+
+  .product-content p {
+    font-size: 14px;
+  }
+
+  .product-btns {
+    gap: 8px;
+  }
+
+  .btn {
+    padding: 6px 16px;
+    font-size: 12px;
+  }
+}

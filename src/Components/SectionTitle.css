@@ -1,0 +1,41 @@
+.section-title1 {
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  /* padding: 10px; */
+  font-size: 40px;
+  line-height: 100%;
+  /* letter-spacing: 0; */
+  line-height: 3rem;
+  text-align: center;
+  color: black;
+  background-color: white;
+  margin-bottom: 40px;
+  /* margin-top: 40px; */
+
+  width: 100%;
+  
+}
+/* ================================
+   MOBILE RESPONSIVE (<=768px)
+================================ */
+@media (max-width: 768px) {
+  .section-title1 {
+    font-size: 22px;        /* smaller text */
+    line-height: 1.4;       /* better spacing */
+    margin-top: 25px;
+    margin-bottom: 25px;
+    padding: 0 20px;        /* keep text inside screen */
+  }
+}
+
+/* ================================
+   SMALL MOBILE (<=480px)
+================================ */
+@media (max-width: 480px) {
+  .section-title1 {
+    font-size: 18px;
+    line-height: 1.35;
+    padding: 0 15px;
+  }
+}

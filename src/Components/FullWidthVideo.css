@@ -1,0 +1,61 @@
+/* Full container controlling the video size */
+.full-video-container {
+  width: 1300px;
+  height: 700px;
+  overflow: hidden;
+  margin: 80px auto 0 auto;   /* auto left/right → CENTER the container */
+  
+  position: relative;
+
+  display: flex;              /* center content inside container */
+  justify-content: center;
+  align-items: center;
+  background: black;          /* optional: no white gaps */
+}
+
+/* Video fills entire container */
+.full-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;          /* fill container without distortion */
+}
+/* =======================================
+   📱 MOBILE + TABLET RESPONSIVE FIX
+   (Desktop stays unchanged)
+======================================= */
+
+/* Tablet (<= 1024px) */
+@media (max-width: 1024px) {
+  .full-video-container {
+    width: 90%;
+    height: 500px;
+  }
+}
+
+/* Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .full-video-container {
+    width: 100%;
+    height: auto;               /* auto height */
+    margin: 40px 0;             /* reduce top margin */
+    border-radius: 0;           /* no sharp edges */
+  }
+
+  .full-video {
+    width: 100%;
+    height: auto;               /* auto height based on width */
+    aspect-ratio: 16 / 9;       /* keep perfect video ratio */
+    object-fit: cover;
+  }
+}
+
+/* Very Small Mobile (<= 480px) */
+@media (max-width: 480px) {
+  .full-video-container {
+    margin: 30px 0;
+  }
+
+  .full-video {
+    aspect-ratio: 16 / 9;
+  }
+}

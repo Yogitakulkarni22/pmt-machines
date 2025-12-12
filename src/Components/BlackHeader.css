@@ -1,0 +1,367 @@
+/* -------------------------------------
+   GLOBAL FONT
+-------------------------------------- */
+
+.bh-header,
+.bh-contact-btn,
+.bh-panel-right a {
+  font-family: "Montserrat", sans-serif;
+}
+
+.bh-nav,
+.bh-nav-item,
+.bh-nav-text,
+.bh-panel-left {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+/* -------------------------------------
+   HEADER BASE
+-------------------------------------- */
+.bh-header {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  padding: 20px 0;
+  z-index: 3000;
+  background: rgba(11, 11, 11, 0.982);
+  transition: background 0.3s ease;
+}
+
+.bh-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 350px;
+  background: rgba(11, 11, 11, 0.982);
+  opacity: 0;
+  transition: 0.3s ease;
+  z-index: -1;
+}
+
+.bh-header.bh-header-active::before {
+  opacity: 1;
+}
+
+.bh-header.bh-products-open::before {
+  height: auto;
+  min-height: 700px;
+}
+
+/* -------------------------------------
+   NAVIGATION WRAPPER
+-------------------------------------- */
+.bh-header-inner {
+  width: 94%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* LOGO */
+.bh-header-logo img {
+  height: 22px;
+}
+
+/* -------------------------------------
+   NAV BAR
+-------------------------------------- */
+.bh-nav {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.bh-nav-text,
+.bh-nav-link {
+  color: #fff;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.bh-arrow-icon {
+  transition: 0.3s;
+}
+
+.bh-nav-item:hover .bh-arrow-icon {
+  transform: rotate(180deg);
+}
+
+/* -------------------------------------
+   ABOUT PANEL (BIG PANEL)
+-------------------------------------- */
+.bh-big-panel {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 100vw;
+  max-width: 1500px;
+  padding: 50px 90px;
+
+  display: flex;
+  justify-content: flex-start;
+  gap: 200px;
+
+  margin-top: -40px;
+  background: transparent;
+  z-index: 3500;
+}
+
+.bh-nav-item:hover .bh-big-panel {
+  display: flex;
+}
+
+.bh-panel-left {
+  color: #fff;
+  font-size: 58px;
+  line-height: 1.1;
+}
+
+.bh-panel-right {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bh-panel-right a {
+  color: #fff;
+  font-size: 18px;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* -------------------------------------
+   PRODUCTS MEGA MENU
+-------------------------------------- */
+.bh-mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  padding: 40px 60px;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: -10px;
+
+  margin-top: -30px;
+  z-index: 3500;
+  background: transparent;
+}
+
+.bh-mega-col,
+.bh-mega-column {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* CATEGORY HEADING */
+.bh-mega-heading {
+  font-family: "Gotham", sans-serif;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* PRODUCT ROW */
+.bh-product-row {
+  color: #fff;
+  display: flex;
+  align-items: flex-start;
+  gap: 1px;
+  cursor: pointer;
+}
+
+.bh-product-row img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  margin-right: 10px;
+}
+
+.bh-product-row img.loaded {
+  opacity: 1;
+}
+
+/* TITLE */
+.bh-prod-title {
+  font-family: "Gotham", sans-serif;
+  font-size: 15px;
+  color: #fff;
+  font-weight: 300;
+}
+
+/* SUBTITLE */
+.bh-prod-sub {
+  font-family: "Gotham", sans-serif;
+  font-size: 12px;
+  opacity: 0.8;
+  color: #ccc;
+  margin-top: 2px;
+}
+
+/* -------------------------------------
+   CONTACT BUTTON
+-------------------------------------- */
+.bh-contact-btn {
+  font-family: "Inter", sans-serif;
+  font-weight: 300;
+  padding: 6px 20px;
+  border-radius: 20px;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 18px;
+  background: transparent;
+}
+
+/* -------------------------------------
+   MOBILE DRAWER (HIDDEN DESKTOP)
+-------------------------------------- */
+.bh-mobile-drawer {
+  display: none;
+}
+
+/* -------------------------------------
+   MOBILE RESPONSIVE
+-------------------------------------- */
+@media (max-width: 900px) {
+
+  .bh-header {
+    margin-top: 0px;
+  }
+
+  .bh-header-logo img {
+    height: 18px;
+  }
+
+  /* HIDE DESKTOP NAV */
+  .bh-nav {
+    display: none;
+  }
+
+  /* HAMBURGER ICON */
+  .bh-mobile-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: pointer;
+    margin-left: auto;
+  }
+
+  .bh-mobile-icon .bh-bar {
+    width: 26px;
+    height: 3px;
+    background: #fff;
+    transition: 0.4s;
+  }
+
+  .bh-bar.bh-open:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+
+  .bh-bar.bh-open:nth-child(2) {
+    opacity: 0;
+  }
+
+  .bh-bar.bh-open:nth-child(3) {
+    transform: rotate(-45deg) translate(6px, -6px);
+  }
+
+  /* FULL DRAWER */
+  .bh-mobile-drawer {
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 300px;
+    height: 100vh;
+    background: #0f0f0f;
+    transition: right 0.35s ease;
+    overflow: hidden;
+    z-index: 9999;
+
+    padding: 70px 20px 20px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bh-mobile-drawer.bh-show {
+    right: 0;
+  }
+
+  /* CLOSE BUTTON */
+  .bh-drawer-close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 32px;
+    color: #fff;
+    cursor: pointer;
+    z-index: 20000;
+  }
+
+  /* DRAWER PANEL */
+  .bh-drawer-panel {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 100%;
+    height: 100%;
+    padding: 70px 20px;
+
+    transform: translateX(100%);
+    transition: 0.4s ease;
+  }
+
+  .bh-drawer-panel.bh-active {
+    transform: translateX(0);
+  }
+
+  /* BACK BUTTON */
+  .bh-drawer-back {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 20px;
+    cursor: pointer;
+  }
+
+  /* TITLE */
+  .bh-drawer-title {
+    color: #fff;
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  /* ITEMS */
+  .bh-mobile-item,
+  .bh-mobile-sub {
+    color: #fff;
+    font-size: 17px;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    cursor: pointer;
+  }
+
+  /* MOBILE CONTACT BUTTON */
+  .bh-mobile-contact-btn {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #fff;
+    color: #fff;
+    background: transparent;
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,55 @@
+/* ---------- PARALLAX DOTS (fixed background) ---------- */
+.dot-wrapper {
+  position: fixed !important;   /* fixed to viewport -> true parallax */
+  inset: 0;                     /* top:0; right:0; bottom:0; left:0; */
+  width: 100vw;
+  height: 100vh;
+  /* background: radial-gradient(#303030 1px, transparent 1px); */
+  background-size: 18px 18px;
+  pointer-events: none;         /* don't block clicks */
+  z-index: -999999 !important;  /* behind everything */
+}
+
+/* ---------- CONTENT (scrolls normally) ---------- */
+.content-area {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- CURSOR (keeps same behavior) ---------- */
+/* Blue ring */
+.cursor-ring {
+  position: fixed !important;
+  width: 26px;
+  height: 26px;
+  border: 2px solid #066385;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 999999 !important;   /* very high so it stays above content */
+  display: block !important;
+  opacity: 1 !important;
+}
+
+/* Blue dot (center) */
+.cursor-dot {
+  position: fixed !important;
+  width: 6px;
+  height: 6px;
+  background: #066385;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1000000 !important;  /* above the ring */
+  display: block !important;
+  opacity: 1 !important;
+}
+
+/* Hide custom cursor on mobile */
+@media (max-width: 768px) {
+  .cursor-dot,
+  .cursor-ring {
+    display: none !important;
+  }
+}
+

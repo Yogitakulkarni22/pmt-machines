@@ -1,0 +1,238 @@
+/* FOOTER MAIN */
+.footer {
+  position: relative;
+  padding: 60px 80px;
+  /* background: #000; */
+  color: black;
+   /* font-family: "Gotham", sans-serif; */
+  overflow: hidden;
+  margin-top: 80px;
+}
+
+/* Dot background */
+.footer-dots {
+  position: absolute;
+  inset: 0;
+  /* background-image: radial-gradient(#444 1px, transparent 1px); */
+  background-size: 20px 20px;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Content Wrapper */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  z-index: 2;
+  position: relative;
+}
+
+/* LEFT CONTENT */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.footer-logo {
+  width: 200px;
+  object-fit: contain;
+}
+
+.footer-social {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+/* CONTACT SECTION */
+.footer-heading {
+     /* font-size: 30px; */
+   font-family: "Gotham", sans-serif;
+  font-weight: 400;
+  font-size: 28px;
+  margin-bottom: 20px;
+  margin-right: 50px;
+  font-weight: 400;
+}
+
+.footer-contact {
+  max-width: 450px;
+}
+
+.footer-locations {
+  display: flex;
+  gap: 60px;
+}
+
+.location-block h4 {
+    font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  /* font-size: 20px; */
+  margin-bottom: 5px;
+}
+
+.location-block p {
+    font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  margin: 4px 0;
+  font-style: normal;
+  line-height: 1.4;
+}
+.location-block .footerno {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: black; /* optional */
+}
+
+
+/* QUICK LINKS */
+.footer-links ul {
+      font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin: 6px 0;
+}
+
+.footer-links a {
+  color: black;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  opacity: 0.7;
+}
+
+/* BOTTOM STRIP */
+.footer-bottom {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  font-size: 14px;
+  margin-top: 40px;
+  border-top: 1px solid #555;
+  padding-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  z-index: 2;
+  position: relative;
+}
+
+.footer-bottom-links a {
+  margin-left: 25px;
+  color: black;
+  text-decoration: none;
+}
+
+.footer-bottom-links a:hover {
+  opacity: 0.7;
+}
+/* ============================================
+   📱 MOBILE FOOTER RESPONSIVE (<=768px)
+   Desktop stays untouched
+=========================================== */
+@media (max-width: 768px) {
+
+  .footer {
+    padding: 40px 20px;
+  }
+
+  /* Stack everything vertically */
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 35px;
+  }
+
+  /* LOGO + SOCIAL */
+  .footer-left {
+    align-items: center;
+  }
+
+  .footer-logo {
+    width: 150px;
+  }
+
+  .footer-social {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* CONTACT SECTION */
+  .footer-contact {
+    max-width: 100%;
+  }
+
+  .footer-heading {
+    font-size: 22px;
+    margin-bottom: 12px;
+    margin-right: 0;
+  }
+
+  .footer-locations {
+    flex-direction: column;
+    gap: 25px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .location-block h4 {
+    font-size: 16px;
+  }
+
+  .location-block p {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .location-block .footerno {
+    font-size: 14px;
+  }
+
+  /* QUICK LINKS */
+  .footer-links {
+    text-align: center;
+  }
+
+  .footer-links ul {
+    margin-top: 10px;
+  }
+
+  .footer-links ul li {
+    margin: 8px 0;
+  }
+
+  .footer-links a {
+    font-size: 14px;
+  }
+
+  /* BOTTOM STRIP */
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+    font-size: 13px;
+    margin-top: 30px;
+  }
+
+  .footer-bottom-links a {
+    margin-left: 0;
+    margin: 0 10px;
+    display: inline-block;
+  }
+}

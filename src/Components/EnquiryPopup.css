@@ -1,0 +1,112 @@
+/* Overlay */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  /* margin-top: 50px; */
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  overflow: hidden; /* No outside scroll */
+  z-index: 999999;
+}
+
+/* Popup box - NOT SCROLLING */
+.popup-box {
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(15px);
+  padding: 25px;
+  border-radius: 16px;
+
+  width: 90%;
+  max-width: 550px;
+  height: 88vh;               /* FIXED height */
+  display: flex;
+  flex-direction: column;     /* Allows inside scrolling */
+
+  position: relative;
+  /* box-shadow: 0 8px 30px rgba(0,0,0,0.25); */
+}
+
+/* Close Button */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+/* MOBILE FIXES */
+@media (max-width: 480px) {
+
+  /* Popup box becomes wider & cleaner */
+  .popup-box {
+    width: 100%;
+    height: 75vh;
+    padding: 15px;
+    border-radius: 18px;
+  }
+
+  /* Title */
+  h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  /* Container scroll area */
+  .container {
+    padding: 0 5px;
+    max-width: 100%;
+  }
+
+  /* Form box */
+  .enquiry-form {
+    padding: 18px;
+    border-radius: 10px;
+  }
+
+  /* Labels */
+  .enquiry-form label {
+    font-size: 12px;
+    /* margin-top: 12px; */
+  }
+
+  /* Inputs */
+  .enquiry-form input {
+    padding: 10px;
+    font-size: 14px;
+    border-radius: 6px;
+  }
+
+  /* Phone row stack */
+  .phone-row-inner {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  /* Submit button */
+  .submit-btn {
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  /* Close button reposition */
+  .close-btn {
+    font-size: 34px;
+    top: 10px;
+    right: -150px;
+  }
+    .textarea-field textarea {
+    min-height: 50px; /* around 4 rows */
+  }
+}

@@ -1,0 +1,342 @@
+.about-hero {
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  position: relative;
+  z-index: 0;
+  margin: 0px auto 30px;
+  background-color: #e1d7d5;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Dark overlay for text readability */
+.about-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); /* Stronger overlay */
+  z-index: 1;
+}
+
+/* Text container */
+.about-hero-overlay {
+  position: absolute;
+  bottom: 35px;
+  left: 35px;
+  z-index: 2; /* above overlay */
+  color: #ffffff;
+}
+
+.about-hero-overlay h1 {
+  font-size: 45px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.about-hero-overlay p {
+  max-width: 550px;
+  line-height: 1.4;
+  opacity: 0.95;
+  font-size: 20px;
+}
+
+/* Add text shadow for visibility */
+.about-hero-overlay h1,
+.about-hero-overlay p {
+  text-shadow: 0px 3px 8px rgba(0, 0, 0, 0.7);
+}
+.QA{
+  font-size: 28px;
+}
+.mission-vision-section {
+  padding: 10px 0;
+}
+
+.mv-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 25px;
+  text-align: left;
+  color: #000;
+}
+
+.mv-text {
+  font-size: 16px;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.mv-line {
+  margin: 25px 0;
+  border: 0;
+  border-top: 1px solid #dcdcdc;
+}
+
+.mv-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.mv-table th {
+  text-align: left;
+  font-size: 16px;
+  padding-bottom: 10px;
+}
+
+.mv-table td {
+  padding: 8px 0;
+  font-size: 15px;
+}
+
+
+/* ========================= */
+/*     TABS SECTION          */
+/* ========================= */
+.about-tabs {
+  display: flex;
+  flex-wrap: wrap;            /* allow wrapping */
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 30px;
+  padding: 10px;
+  
+}
+
+.tab-btn {
+  padding: 12px 26px;
+  background: #e9e9e9;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  white-space: nowrap;        /* prevents breaking inside text */
+}
+
+.tab-btn:hover {
+  background: #d4d4d4;
+}
+
+.tab-btn.active {
+  background: #d26954;
+  color: white;
+  font-weight: 600;
+}
+
+/* ========================= */
+/*     TAB CONTENT           */
+/* ========================= */
+
+.about-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 10px 20px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+   background: #FFF7F5;
+  border-radius: 20px;
+}
+
+/* ---- TWO COLUMN LAYOUT ---- */
+.about-two-col {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* Left column text */
+.about-two-col .left {
+  flex: 1;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #333;
+}
+
+
+.about-two-col .right {
+  flex: 1;
+}
+
+.about-two-col .right img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.about-two-col .right1 {
+  flex: 1;
+}
+
+.about-two-col .right1 img {
+  width: 100%;
+  height: 520px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.about-two-col .right2 {
+  flex: 1;
+}
+
+.about-two-col .right2 img {
+  width: 100%;
+  height: 420px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* -- Responsive for Mobile -- */
+@media (max-width: 768px) {
+  .about-two-col {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .about-two-col .right img {
+    width: 100%;
+    height: auto;
+  }
+}
+/* Section Title */
+.section-title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.mt-30 {
+  margin-top: 28px;
+}
+
+/* Bullet List Style */
+.about-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.about-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  font-size: 16px;
+  color: #444;
+}
+
+/* Small Note Paragraph */
+.about-note {
+  margin-top: 10px;
+  font-size: 18px;
+  
+  opacity: 0.85;
+}
+
+/* Two Column Layout (already used on other sections) */
+.about-two-col {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+
+.about-two-col .left {
+  flex: 1;
+}
+
+.about-two-col .right {
+  flex: 1;
+}
+
+.about-two-col .right img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.pmt-tagline {
+  display: none; /* hide on desktop */
+}
+
+/* Mobile view ONLY */
+@media (max-width: 768px) {
+  .pmt-tagline {
+    display: block;
+    font-family: "Gautham", sans-serif;
+    font-weight: 700;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 80px;
+    color: #222;
+  }
+}
+
+
+
+/* ========================= */
+/*      MOBILE RESPONSIVE    */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  .about-tabs {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 20px;
+    justify-content: center;
+    gap: 12px 15px;   /* row gap | column gap */
+  }
+
+  .tab-btn {
+    margin-right: 10px;
+    width: auto;        /* TWO buttons per row */
+    padding: 12px 10px;
+    font-size: 12px;
+    text-align: center;
+    white-space: nowrap;
+  }
+}
+
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .about-tabs {
+    gap: 8px;
+    justify-content: flex-start;  /* align left when wrapped */
+    padding: 5px 10px;
+  }
+
+  .tab-btn {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}
+
+/* Very tiny screens (≤ 360px) */
+@media (max-width: 360px) {
+  .tab-btn {
+    padding: 6px 12px;
+    font-size: 12px;          /* smallest readable size */
+  }
+}
+@media (max-width: 768px) {
+  .about-hero {
+    height: 460px;
+    border-radius: 12px;
+    border-radius: 0%;
+  }
+
+  .about-hero-overlay h1 {
+    font-size: 24px;
+  }
+
+  .about-hero-overlay p {
+    font-size: 14px;
+  }
+
+  
+
+}
+

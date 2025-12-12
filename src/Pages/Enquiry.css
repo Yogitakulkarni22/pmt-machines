@@ -1,0 +1,216 @@
+.container {
+  max-width: 550px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 10px;
+  flex: 1;                   /* IMPORTANT */
+  overflow-y: auto;          /* ONLY THIS SCROLLS */
+}
+/* Hide scrollbar for form scrolling */
+.container {
+  scrollbar-width: none;        /* Firefox */
+}
+
+.container::-webkit-scrollbar {
+  display: none;                /* Chrome, Safari */
+}
+
+
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.field {
+  position: relative;
+  flex: 1;
+}
+.wide-textarea textarea {
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  margin-top: 5px;
+  border-radius: 8px;
+}
+
+
+/* INPUT */
+.field input {
+  width: 100%;
+  padding: 14px 12px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s ease;
+  text-align: left;     /* CENTER INPUT TEXT */
+  color:  #777;
+}
+
+/* LABEL centered perfectly */
+.field label {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);  /* FULL CENTER */
+  color:  #777;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.15s ease;
+  width: 100%;
+  text-align: left;
+  margin-left: 10px;
+}
+
+/* Hide label on focus */
+.field input:focus + label {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Hide label after typing */
+.field input:not(:placeholder-shown) + label {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Hide placeholder (logic only) */
+.field input::placeholder {
+  opacity: 0;
+}
+
+/* ---------- Form Box ---------- */
+.enquiry-form {
+  /* background: #fafafa; */
+  padding: 20px;
+  /* border-radius: 12px; */
+  /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); */
+  height: auto;
+}
+
+
+/* ---------- Labels ---------- */
+.enquiry-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  /* margin-top: 15px; */
+}
+
+/* ---------- Input fields ---------- */
+.enquiry-form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 14px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+.textarea-field {
+  position: relative;
+  width: 100%;
+}
+
+/* Textarea styling */
+.textarea-field textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  resize: vertical;
+  background: white;
+}
+
+/* Center the label inside textarea */
+.textarea-field label {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* centers it */
+  font-size: 14px;
+  color: #777;
+  pointer-events: none; /* disable clicking */
+  transition: opacity 0.25s ease;
+}
+
+/* When user clicks OR types → hide label */
+.textarea-field textarea:focus + label,
+.textarea-field textarea:not(:placeholder-shown) + label {
+  opacity: 0;
+  visibility: hidden;
+}
+
+
+
+/* ---------- Phone Row ---------- */
+.phone-row-inner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.phone-row-inner input {
+  flex: 1;
+}
+
+/* ---------- Buttons ---------- */
+.submit-btn {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  background-color: #d26954;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  width: auto;
+
+  display: block;
+  margin: 20px auto 0 auto; /* centers the button */
+}
+
+
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------- Submit Button ---------- */
+.submit-btn {
+  /* width: 100%; */
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/* ---------- Message ---------- */
+.message {
+  margin-top: 15px;
+  /* text-align: center; */
+  font-weight: 600;
+  color: #333;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .phone-row-inner {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}

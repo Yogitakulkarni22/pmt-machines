@@ -1,0 +1,90 @@
+.section-banner {
+  margin-top: 80px;
+  width: 100%;
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 60px 60px;
+  color: black;
+  gap: 0px;
+}
+
+/* TEXT STYLE EXACT AS SCREENSHOT */
+.banner-text {
+  font-family: "Gotham", sans-serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 40px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  max-width: 100%;
+  margin-left: 80px;
+  line-height: 3rem;
+}
+
+/* CONTACT BUTTON */
+.banner-btn {
+ font-family: "Gotham", sans-serif;
+  font-size: 18px;
+  color: black;
+margin-right: 80px;
+  background: transparent;
+  padding: 8px 22px;
+  border-radius: 8px;
+  border: 1.3px solid black;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.banner-btn:hover {
+   background: #D56852;
+  color: white;
+   border: 1.3px solid #F87E65;
+}
+/* ============================================
+   📱 MOBILE RESPONSIVE (<= 768px)
+   Desktop stays EXACT SAME
+============================================ */
+@media (max-width: 768px) {
+
+  .section-banner {
+    flex-direction: column;     /* stack text + button */
+    text-align: center;
+    padding: 40px 20px;         /* smaller padding */
+    gap: 20px;
+  }
+
+  .banner-text {
+    font-size: 30px;            /* smaller title */
+    line-height: 1.4;
+    margin-left: 0;             /* remove left offset */
+    margin-right: 0;
+    padding: 0 10px;            /* prevent overflow */
+  }
+
+  .banner-btn {
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 10px;
+    margin-right: 0;            /* center the button */
+  }
+}
+
+/* ================================
+   📱 SMALL MOBILE (<= 480px)
+================================ */
+@media (max-width: 480px) {
+
+  .banner-text {
+    font-size: 28px;
+    line-height: 1.35;
+  }
+
+  .banner-btn {
+    font-size: 15px;
+    padding: 8px 20px;
+  }
+}

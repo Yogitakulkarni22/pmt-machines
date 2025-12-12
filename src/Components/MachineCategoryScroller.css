@@ -1,0 +1,99 @@
+.scroll-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  background: transparent;
+  margin-top: -150px;      
+  z-index: 5;              
+  pointer-events: auto;
+}
+
+
+.scroll-container {
+  display: flex;
+  animation: scroll-left 25s linear infinite;
+}
+
+.scroll-wrapper:hover .scroll-container {
+  animation-play-state: paused;
+}
+
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.scroll-item {
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  padding: 5px;
+}
+
+
+.glass-bg {
+  width: auto;
+  padding: 5px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  text-align: left;
+  display: flex;               
+  align-items: center;
+  gap: 15px;                   
+}
+
+.machine-img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.text-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: white;
+    font-family: "Inter", sans-serif;
+  font-size: 15px;
+font-weight: 400;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  color: white;
+  font-family: "Roboto", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  margin: 2px 0 0 0;
+}
+
+@media (max-width: 768px) {
+
+  .scroll-item {
+    width: 260px;
+  }
+
+  .machine-img {
+    width: 70px;
+  }
+
+  .title {
+    font-size: 13px;
+  }
+
+  /* Make scrolling faster on mobile */
+  .scroll-container {
+    animation: scroll-left 5s linear infinite !important;
+  }
+}
+

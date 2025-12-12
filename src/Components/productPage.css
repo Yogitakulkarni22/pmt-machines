@@ -1,0 +1,383 @@
+/* -------------------------------------
+   GLOBAL FONT SETTINGS
+-------------------------------------- */
+
+/* ALL TEXT → Montserrat Light */
+.product-page,
+.product-page p,
+.product-page li,
+.product-page td,
+.product-page span,
+.pp-description-list li,
+.pp-applications-box,
+.pp-related-item p,
+.pp-btn,
+.pp-spec-table td {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;     /* LIGHT */
+  color: #232121;
+}
+
+
+/* ALL HEADINGS → Gotham Medium */
+.product-page h1,
+.product-page h2,
+.product-page h3,
+.product-page h4,
+.product-page h5,
+.pp-description-box h3,
+.pp-spec-section h3,
+.pp-applications-box h3,
+.pp-related-section h3,
+.pp-spec-table th,
+.pp-badge {
+  font-family: "Gotham", sans-serif !important;
+  font-weight: 500;  /* medium */
+  color: #232121;
+}
+
+
+/* -------------------------------------
+   MAIN WRAPPER
+-------------------------------------- */
+.product-page {
+  width: 100%;
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+  padding-top: 120px;
+}
+
+/* -------------------
+     TITLE SECTION
+--------------------- */
+/* .pp-title-row {
+  display: block;
+} */
+
+.pp-title {
+  color: #232121;
+  font-size: 26px;
+  margin: 0;
+  text-align: left;   /* ⬅️ FIXED */
+  width: 100%;        /* ensures full row */
+  display: block;
+}
+
+
+.pp-badge {
+  background: white;
+  padding: 3px 10px;
+  color: #E66A51;
+  font-size: 16px;
+  font-weight: 400;
+  border-radius: 6px;
+  border: 2px solid #E66A51;
+}
+
+.pp-title-line {
+  border: none;
+  border-bottom: 1px solid #B1B1B1;
+  margin: 30px 0 20px 0;
+  width: 90%;
+}
+
+.pp-title-line1 {
+  border: none;
+  border-bottom: 1px solid #B1B1B1;
+  margin: 30px 0 20px 0;
+  width: 50%;
+}
+
+
+
+/* -------------------------------------
+   TOP SECTION (DESCRIPTION + IMAGE)
+-------------------------------------- */
+.pp-top-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  gap: 40px;
+}
+
+/* LEFT DESCRIPTION */
+.pp-description-box {
+  width: 55%;
+}
+
+.pp-description-box h3 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.pp-description-list li {
+   list-style: none; 
+  margin-bottom: 6px;
+  font-size: 18px;
+  color: #4D4A4A;
+  line-height: 1.6;
+}
+
+/* DOWNLOAD BUTTON */
+.pp-buttons1 {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.pp-btn2 {
+  padding: 7px 18px;
+  background-color: #D56852;
+  border: 1px solid white;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  margin-left: 350px;
+}
+
+/* RIGHT IMAGE */
+.pp-image-box {
+  width: 40%;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  background-color: #E5E5E5;
+  border-radius: 20px;
+}
+
+.pp-image-box img {
+  width: 100%;
+  height: 400px;
+  max-width: 380px;
+  border-radius: 6px;
+}
+
+/* -------------------------------------
+   SPECIFICATION / APPLICATION TABS
+-------------------------------------- */
+.pp-buttons {
+  margin-top: 18px;
+  display: flex;
+  gap: 12px;
+  margin-left: 20px;
+}
+
+.pp-btn {
+  padding: 7px 18px;
+  background: white;
+  border: 1px solid #D56852;
+  color: #D56852;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.pp-btn.active {
+  background: #D56852;
+  color: white;
+}
+
+/* SPECIFICATION SECTION */
+.pp-spec-section.active-section {
+  background: #FFF7F5;
+  border-radius: 12px;
+  margin: 40px auto 0; /* ⬅ CENTER IT */
+  padding-top: 20px;
+  width: 900px;
+}
+
+.pp-spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  
+}
+
+.pp-spec-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.pp-spec-table td {
+  padding: 15px 15px;
+  border-bottom: 1px solid #e6e6e6;
+}
+/* Center merged name cell */
+.spec-name-cell {
+  vertical-align: middle !important;
+  font-weight: 600;
+  color: #000;
+}
+
+
+/* -------------------------------------
+   APPLICATIONS
+-------------------------------------- */
+.pp-applications-box {
+  margin-top: 25px;
+  padding: 15px 50px;
+}
+
+.pp-applications-box li {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+/* -------------------------------------
+   RELATED PRODUCTS - AUTO SLIDER
+-------------------------------------- */
+.pp-related-section {
+  margin-top: 60px;
+}
+
+.pp-related-section h3 {
+  font-size: 25px;
+  font-weight: 400;
+  color: #252626;
+  font-family: "Gotham", sans-serif;
+}
+
+.pp-related-slider {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.pp-related-track {
+  display: flex;
+  gap: 25px;
+  animation: scrollLeft 10s linear infinite;
+}
+.pp-related-item {
+  min-width: calc(25% - 20px);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.pp-related-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain; /* keeps shape clean */
+}
+.pp-related-item p{
+  margin-top: 10px;
+  font-weight: 500;
+
+}
+
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* -------------------------------------
+   RESPONSIVE DESIGN
+-------------------------------------- */
+
+/* TABLET — show 3 items */
+@media (max-width: 1024px) {
+  
+  .pp-related-item {
+    min-width: calc(33.33% - 20px);
+  }
+  .pp-description-box h3 {
+    font-size: 28px;
+  }
+}
+
+/* MOBILE LARGE — show 2 items */
+@media (max-width: 700px) {
+  .pp-spec-section.active-section {
+  background: #FFF7F5;
+  border-radius: 12px;
+  margin: 40px auto 0; /* ⬅ CENTER IT */
+  padding-top: 20px;
+  width: 342PX;
+}
+  .pp-top-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pp-description-box,
+  .pp-image-box {
+    width: 100%;
+  }
+
+  .pp-buttons {
+    flex-wrap: wrap;
+  }
+
+  .pp-related-item {
+    min-width: calc(50% - 20px);
+  }
+  
+.pp-related-item img {
+  width: 80%;
+  height: 200px;
+  object-fit: contain; /* keeps shape clean */
+}
+.pp-related-track {
+  display: flex;
+  gap: 10px;
+  animation: scrollLeft 5s linear infinite;
+}
+}
+
+/* SMALL MOBILE — show 1 item */
+@media (max-width: 450px) {
+  .product-page {
+    padding-top: 80px;
+  }
+
+  .pp-title {
+    
+    font-size: 22px;
+    /* margin-left: 100px; */
+    color: #252626;
+    margin-top: 30px;
+  }
+
+  .pp-description-list li {
+    font-size: 16px;
+  }
+
+  .pp-image-box img {
+    height: auto;
+  }
+
+  .pp-related-item {
+    min-width: 100%;
+  }
+  .pp-btn2 {
+  padding: 7px 18px;
+  background: #D56852;
+  border: 1px solid white;
+  color: white;
+  border-radius: 6px;
+  font-size: 16px;
+  width: auto;
+  cursor: pointer;
+  margin-left: 0px;
+  margin-top: 10px;
+}
+.pp-btn{
+  font-size: 16px;
+  width: auto;
+}
+.pp-spec-table td {
+  padding: 10px 2px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+}

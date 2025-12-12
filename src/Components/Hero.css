@@ -1,0 +1,121 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Video Background */
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+/* Dark overlay */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+}
+
+/* Centered Content */
+.hero-content {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 35%;
+  transform: translate(-50%, -50%);
+  text-align: left;
+  color: white;
+  width: 55%;
+}
+
+.hero-content h1 {
+  font-size: 30px;
+    font-family: "Inter", sans-serif;
+  font-weight: 400;
+  /* margin-bottom: 15px; */
+}
+
+.hero-content p {
+    font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  opacity: 0.8;
+  margin-top: 8px;
+  margin-bottom: 25px;
+}
+
+.explore-btn {
+     font-family: "Inter", sans-serif;
+  padding: 8px 28px;
+  border: 2px solid white;
+  font-weight: 300;
+  background: transparent;
+  color: white;
+  font-size: 18px;
+  border-radius: 20px;
+
+  cursor: pointer;
+}
+
+/* Arrows */
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 4;
+ font-weight: 200; 
+  background: transparent;   /* remove box bg */
+  border: none;              /* remove border */
+  color: white;
+  font-size: 58px;           /* slightly bigger arrow */
+  padding: 0;                /* remove padding box effect */
+  cursor: pointer;
+  transform: translateY(-50%);
+  transition: 0.3s ease;
+}
+
+
+.arrow:hover {
+  color: gray;
+}
+
+.left {
+  left: 20px;
+}
+
+.right {
+  right: 20px;
+}
+/* ========================= */
+/*  MOBILE / RESPONSIVE FIX  */
+/* ========================= */
+@media (max-width: 768px) {
+  .arrow {
+    font-size: 60px;        /* slightly smaller for mobile */
+    top: 60%;               /* move lower so it doesn't overlap text */
+  }
+
+  .left {
+    left: -180px;             /* closer to edges */
+  }
+
+  .right {
+    right: -150px;
+  }
+.explore-btn{
+   padding: 8px 20px;
+   width: 70%;
+}
+
+}
