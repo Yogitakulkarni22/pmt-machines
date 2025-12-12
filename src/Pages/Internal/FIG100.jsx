@@ -1,4 +1,3 @@
-import React from "react";
 import ProductPage from "../../Components/ProductPage";
 
 import pro1 from "../../assets/products/pro/Grinding/Internal_Grinding/FIG100.png";

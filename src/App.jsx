@@ -29,7 +29,7 @@ import ZX4000 from "./Pages/Cylindrical Grinding/ZX4000.jsx";
 import ZX5000 from "./Pages/Cylindrical Grinding/ZX5000.jsx";
 import ZX6000 from "./Pages/Cylindrical Grinding/ZX6000.jsx";
 import FIG50 from "./Pages/Internal/FIG50.jsx";
-import FIG100 from "./Pages/Internal/FIG100.JSX";
+// import FIG100 from "./Pages/Internal/FIG100.JSX";
 import FIG200 from "./Pages/Internal/FIG200.jsx";
 import FIGE2x2100 from "./Pages/Internal/FIGE2x2100.jsx";
 import FIGE2x2150 from "./Pages/Internal/FIGE2x2150.jsx";
@@ -96,7 +96,7 @@ export default function App() {
               <Route path="/ZX5000" element={<ZX5000 />} />
               <Route path="/ZX6000" element={<ZX6000 />} />
                <Route path="/FIG50" element={<FIG50 />} />
-                <Route path="/FIG100" element={<FIG100 />} />
+                {/* <Route path="/FIG100" element={<FIG100 />} /> */}
                  <Route path="/FIG200" element={<FIG200 />} />
                   <Route path="/FIGE2x2100" element={<FIGE2x2100 />} />
                    <Route path="/FIGE2x2150" element={<FIGE2x2150 />} />
